@@ -56,7 +56,7 @@ I hope Stoicism helps you as much as it has helped me, to live life fully and ex
 [^genetic-factors]: I feel the strongest reason that we are not in control of our desires is our gender. It is the strongest determinant of our attraction to the opposite sex, and we were not free to make this decision, it having been decided at birth.
 [^consciousness-illusion]: Interestingly, [illusionism](https://aeon.co/essays/what-if-your-consciousness-is-an-illusion-created-by-your-brain) posits that phenomenal properties are illusory - that our sense of seeing red, feeling happy and so on are a sort of 'misrepresentation' of complex patterns of brain activity.
 [^freedom-of-thought]: Sam Harris has put forth a good argument about this - namely that we have no control over what thoughts come into our mind. This has implications with regards to our available actions and subsequent thoughts.
-[^free-will-story]: An [interesting story](https://www.nature.com/articles/436150a) on the lack of free will.
+[^free-will-story]: An [interesting story](https://web.archive.org/web/20241230060914/https://www.nature.com/articles/436150a) on the lack of free will.
 [^sartre]: We are not free, not to be free, as Sartre wrote: _"Man is condemned to be free; because once thrown into the world, he is responsible for everything he does."_
 [^fatalism]: Unless it was already determined that an individual would pursue fatalism.
 [^stoicism]: Some great books are Marcus Aurelius' [Meditations](https://www.goodreads.com/book/show/30659.Meditations), and Epictetus' [Enchiridion](https://www.goodreads.com/book/show/2085705.Discourses_and_Enchiridion).
